@@ -1,0 +1,7 @@
+timestamp,city,forecast_date,temperature,temperature_min,temperature_max,condition,wind,humidity,pressure,visibility,dew_point,feels_like
+2026-05-01 20:53:58,manila,2026-05-01,33 °C,27 °C,35 °C,Sunny,24 km/h,49%,N/A,N/A,N/A,37 °C
+2026-05-01 20:53:58,manila,2026-05-02,33 °C,27 °C,35 °C,Sunny,24 km/h,49%,N/A,N/A,N/A,37 °C
+2026-05-01 20:53:58,manila,2026-05-03,33 °C,27 °C,35 °C,Sunny,24 km/h,49%,N/A,N/A,N/A,37 °C
+2026-05-01 21:00:46,manila,2026-05-01,31 °C,27 °C,35 °C,Clear,23 km/h,63%,N/A,N/A,N/A,36 °C
+2026-05-01 21:00:46,manila,2026-05-02,31 °C,27 °C,35 °C,Clear,23 km/h,63%,N/A,N/A,N/A,36 °C
+2026-05-01 21:00:46,manila,2026-05-03,31 °C,27 °C,35 °C,Clear,23 km/h,63%,N/A,N/A,N/A,36 °C
